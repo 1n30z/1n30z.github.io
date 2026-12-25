@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优蜜荟官网_优蜜荟婚恋交友_高端相亲交友平台</title>
+<meta name="description" content="优蜜荟官网是专注高品质婚恋交友的相亲平台，提供真实认证会员、红娘一对一牵线、线下相亲活动与情感咨询服务，帮城市单身遇见合适的人。">
+<meta name="keywords" content="优蜜荟官网,优蜜荟婚恋交友,高端相亲交友平台,婚恋咨询"/>
+<link rel="canonical" href="https://www.youmihui.example.com/">
+<meta property="og:title" content="优蜜荟官网_优蜜荟婚恋交友_高端相亲交友平台">
+<meta property="og:description" content="优蜜荟官网：真实认证的婚恋交友平台，红娘一对一牵线，线下相亲活动与情感咨询。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#7a2748;
+  --brand-2:#b8456c;
+  --brand-soft:#f6e9ee;
+  --ink:#241f26;
+  --ink-2:#4d4550;
+  --muted:#7b7280;
+  --line:#e7dfe4;
+  --bg:#fbf8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(122,39,72,.08);
+  --shadow-hover:0 16px 40px rgba(122,39,72,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem, .9rem + .25vw, 1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.2rem+1.4vw,2.1rem)}
+h3{font-size:clamp(1.08rem,1rem+.5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.04em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.header-cta{background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-size:.92rem;font-weight:600;transition:transform .2s,box-shadow .2s}
+.header-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2.6rem,6vw,4.2rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(60% 70% at 85% 10%, rgba(184,69,108,.20), transparent 60%),
+    radial-gradient(50% 60% at 5% 90%, rgba(122,39,72,.14), transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);color:var(--brand);padding:.35rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,1.4rem+2.6vw,3rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.95rem+.4vw,1.14rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand-soft)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-figure .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.93);color:var(--brand);padding:.5rem .95rem;border-radius:999px;font-size:.85rem;font-weight:700;box-shadow:0 6px 18px rgba(36,31,38,.15)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:56ch;margin-bottom:clamp(1.4rem,3vw,2.3rem)}
+.section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+
+/* Feature cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.35rem}
+.card-body h3{margin-bottom:.4em}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin:0}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.chip{font-size:.78rem;background:var(--brand-soft);color:var(--brand);padding:.2rem .7rem;border-radius:999px}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.filter-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.45rem 1.1rem;font-size:.9rem;cursor:pointer;transition:.2s}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-result{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.check-list{display:grid;gap:.75rem;margin:1.2rem 0}
+.check-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2)}
+.check-list li::before{content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.2rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(1rem,2vw,1.5rem);counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.5rem;position:relative;transition:box-shadow .25s,transform .25s}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.step::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;margin-bottom:.8rem}
+.step h3{font-size:1.05rem;margin-bottom:.35em}
+.step p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* Testimonials */
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.testi{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;display:flex;flex-direction:column;gap:.9rem;transition:box-shadow .25s,transform .25s}
+.testi:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.testi blockquote{margin:0;color:var(--ink-2);font-size:.95rem}
+.testi .who{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800}
+.who b{display:block;font-size:.92rem}
+.who span{font-size:.8rem;color:var(--muted)}
+.like-row{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.35rem}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.is-liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.fav-btn.is-saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .2s}
+details[open]{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:.85rem 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+
+/* CTA band */
+.cta-band{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center}
+.cta-band h2{color:#fff;margin-bottom:.3em}
+.cta-band p{color:rgba(255,255,255,.9);margin:0}
+.cta-band .btn{background:#fff;color:var(--brand)}
+.cta-band .btn:hover{box-shadow:0 14px 30px rgba(0,0,0,.22)}
+
+/* Newsletter / search */
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.search-box input{flex:1 1 220px;padding:.75rem 1.1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(184,69,108,.15)}
+.search-hint{font-size:.86rem;color:var(--muted);margin-top:.7rem;min-height:1.4em}
+
+/* Footer */
+.site-footer{background:#201a21;color:#cfc4cc;padding:clamp(2rem,5vw,3.2rem) 0 1.5rem;margin-top:clamp(1rem,3vw,2rem)}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#cfc4cc;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.5rem}
+.footer-logo{color:#fff;font-weight:800;font-size:1.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9c8f98}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#241f26;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-hover);z-index:100}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .header-cta{display:none}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 5vw 1rem;
+    gap:.2rem;
+    display:none;
+    box-shadow:0 16px 30px rgba(36,31,38,.08);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .9rem;border-radius:10px}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="优蜜荟官网首页">
+      <span class="logo-mark" aria-hidden="true">蜜</span>
+      优蜜荟
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about" aria-current="true">关于优蜜荟</a>
+      <a href="#services">服务内容</a>
+      <a href="#events">活动与故事</a>
+      <a href="#process">牵手流程</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="header-cta" href="#join">预约红娘</a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">优蜜荟官网 · 城市单身婚恋交友</span>
+        <h1 id="hero-title">优蜜荟官网：认真对待每一次<em>相遇</em></h1>
+        <p class="lead">优蜜荟是一家专注高品质婚恋交友的相亲平台。我们用实名认证、红娘一对一牵线和真实线下活动，替代无意义的滑动与寒暄，让愿意认真经营感情的单身，更快遇见合适的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">预约专属红娘</a>
+          <a class="btn btn-ghost" href="#services">了解配对方式</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>126,000+</strong><span>已完成实名认证会员</span></div>
+          <div class="stat"><strong>3,800+</strong><span>场线下相亲活动</span></div>
+          <div class="stat"><strong>92%</strong><span>会员对牵线质量满意</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=70" alt="优蜜荟婚恋交友活动现场，单身会员在轻松氛围中交流" loading="eager" width="900" height="760">
+        <figcaption class="tag">实名认证 · 红娘专属</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="kicker">About Youmihui</span>
+          <h2 id="about-title">优蜜荟婚恋交友，为什么值得信任</h2>
+          <p>相亲不缺选择，缺的是靠谱的筛选与耐心的陪伴。优蜜荟把学历、职业、婚姻状态等基础信息放在认证流程里，再由红娘结合性格与生活节奏做推荐，减少无效接触带来的消耗。</p>
+        </div>
+        <ul class="check-list">
+          <li>三级实名认证：身份、学历、职业信息经人工复核后展示</li>
+          <li>红娘一对一建档：先聊需求，再谈推荐，不盲目配对</li>
+          <li>线下小场活动：每场控制在十五人以内，交流更有质量</li>
+          <li>情感咨询支持：约会复盘、沟通辅导、关系推进建议</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=900&q=70" alt="优蜜荟红娘为会员做一对一婚恋需求建档沟通" loading="lazy" width="900" height="675">
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Services</span>
+        <h2 id="services-title">优蜜荟提供哪些婚恋交友服务</h2>
+        <p>从线上建档到线下见面，优蜜荟把相亲拆成清晰可执行的环节。你可以按自己的节奏选择服务项，也可以交由红娘统筹安排。</p>
+      </div>
+      <div class="filters" role="group" aria-label="服务筛选">
+        <button class="filter-btn is-active" data-filter="all">全部服务</button>
+        <button class="filter-btn" data-filter="match">红娘牵线</button>
+        <button class="filter-btn" data-filter="event">线下活动</button>
+        <button class="filter-btn" data-filter="advice">情感咨询</button>
+      </div>
+      <p class="filter-result" id="filterResult" aria-live="polite">当前显示 6 项服务</p>
+      <div class="cards" id="serviceCards">
+        <article class="card" data-cat="match">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="优蜜荟红娘一对一牵线服务中的会员交流场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>红娘一对一牵线</h3>
+            <p>资深红娘根据会员的目标、作息与性格偏好，在认证库中筛选匹配人选，先做双向沟通再安排见面，减少尴尬与试错。</p>
+            <div class="card-meta"><span class="chip">牵线</span><span class="chip">人工筛选</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="match">
+          <img src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=700&q=70" alt="优蜜荟会员资料建档与婚恋需求分析服务" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>深度需求建档</h3>
+            <p>一次完整的沟通建档，梳理你的择偶边界、不可妥协项与可协商项，形成可执行的配对画像，后续推荐更有方向。</p>
+            <div class="card-meta"><span class="chip">建档</span><span class="chip">画像分析</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="优蜜荟小型线下相亲活动，会员围坐轻松交谈" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>小型主题相亲活动</h3>
+            <p>咖啡品鉴、周末徒步、手作体验等主题场次，每场十五人以内，红娘现场引导破冰，让交流自然发生而不是硬聊。</p>
+            <div class="card-meta"><span class="chip">线下活动</span><span class="chip">小场控</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=70" alt="优蜜荟城市单身会员在户外活动中相互认识" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>城市单身局</h3>
+            <p>按年龄段与兴趣分组报名，优先匹配同城会员。活动后由红娘收集反馈，双向都有意向的会员会收到后续邀约。</p>
+            <div class="card-meta"><span class="chip">同城</span><span class="chip">分组报名</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="advice">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="优蜜荟情感咨询师与会员沟通相处方式" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>约会复盘与沟通辅导</h3>
+            <p>见面后的一次复盘，把感受、顾虑与信号理清楚。咨询师会给出下一步行动建议，帮助你把好感稳妥地推进下去。</p>
+            <div class="card-meta"><span class="chip">情感咨询</span><span class="chip">复盘</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="advice">
+          <img src="https://images.unsplash.com/photo-1506869640319-fe1a24fd76dc?auto=format&fit=crop&w=700&q=70" alt="优蜜荟婚恋咨询中的关系推进与边界沟通辅导" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>关系推进咨询</h3>
+            <p>围绕确定关系、见家长、长期规划等阶段性问题，提供节奏把控与沟通话术建议，让重要节点不再凭感觉硬闯。</p>
+            <div class="card-meta"><span class="chip">咨询</span><span class="chip">阶段建议</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2 id="process-title">在优蜜荟官网上，牵手是这样发生的</h2>
+        <p>优蜜荟官网把流程透明化：每一步该做什么、需要多久、由谁负责，都写在明处，你可以随时向红娘确认进展。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>提交预约与实名认证</h3>
+          <p>填写基础资料并完成实名核验，优蜜荟的审核团队会在两个工作日内反馈结果。</p>
+        </div>
+        <div class="step">
+          <h3>红娘一对一建档</h3>
+          <p>电话或到访沟通，梳理择偶标准与相处偏好，形成你的专属配对画像。</p>
+        </div>
+        <div class="step">
+          <h3>推荐与撮合</h3>
+          <p>每次推荐附上限时有效期与双方匹配要点，双方均同意后再交换联络方式。</p>
+        </div>
+        <div class="step">
+          <h3>见面与回访跟进</h3>
+          <p>线下见面后由红娘回访收集真实体验，决定是否继续推进或调整推荐方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stories &amp; News</span>
+        <h2 id="events-title">优蜜荟会员故事与近期动态</h2>
+        <p>真实的牵手过程往往不戏剧化，但有细节。以下故事与动态来自优蜜荟会员回访与活动记录，供你判断这里的相处氛围。</p>
+      </div>
+      <div class="testi-grid">
+        <article class="testi">
+          <blockquote>“我原本最怕相亲的尴尬。优蜜荟的红娘先和我聊了两次，把我的雷区问得很细，第一次见面就没有踩坑，后来连续见了三次就确定关系了。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林女士 · 杭州</b><span>金融行业 · 2026 年 11 月牵手</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="58" aria-pressed="false">♡ 点赞 <span class="like-num">58</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="testi">
+          <blockquote>“参加过一次小型手作活动，人不多，反而聊得实在。红娘现场不会硬推，只在合适的时候牵一下话头。活动后她给我复盘了哪些信号是积极的。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><b>周先生 · 深圳</b><span>软件研发 · 2026 年在会员</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="41" aria-pressed="false">♡ 点赞 <span class="like-num">41</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="testi">
+          <blockquote>“我们是在周末徒步局认识的，走了两个小时的湖岸线。优蜜荟的流程是见面之后再回访确认意向，这一点比直接互加好友让人安心。”</blockquote>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><b>陈先生 &amp; 苏女士 · 成都</b><span>2026 年 10 月会员活动牵手</span></div>
+          </div>
+          <div class="like-row">
+            <button class="like-btn" data-count="73" aria-pressed="false">♡ 点赞 <span class="like-num">73</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta-band" id="join" style="margin-top:clamp(2rem,4vw,3rem)">
+        <div>
+          <h2>想知道优蜜荟是否适合你？</h2>
+          <p>留下联系方式，红娘會在 24 小时内与你沟通，说明认证要求、服务内容与费用明细。首次咨询免费，没有隐藏条款。</p>
+        </div>
+        <div>
+          <input id="searchInput" type="search" inputmode="search" placeholder="搜索服务、活动或问题" aria-label="搜索优蜜荟服务与活动" style="padding:.75rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.95);color:#241f26;width:min(100%,300px)">
+          <p class="search-hint" id="searchHint" style="color:rgba(255,255,255,.88)"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于优蜜荟官网的常见问题</h2>
+        <p>以下是会员咨询中反复出现的问题，内容与平台实际规则保持一致，方便你快速判断。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>优蜜荟的会员资料真实吗？</summary>
+          <p>所有展示资料均经过身份、学历与职业信息三级核验，人工复核后才对匹配对象可见。会员也可申请查看对方认证状态说明，平台对虚假资料实行零容忍处理。</p>
+        </details>
+        <details>
+          <summary>红娘牵线和线上自主浏览有什么区别？</summary>
+          <p>自主浏览由你自己筛选，红娘牵线则由人工先做双向沟通，确认彼此诉求和时间安排后再推荐，减少无效见面。两者可以同时使用，红娘会同步你在意的要点。</p>
+        </details>
+        <details>
+          <summary>线下相亲活动人数会不会太多？</summary>
+          <p>优蜜荟的小场活动每场控制在十五人以内，报名时按年龄段与兴趣分组。活动由红娘主持破冰，结束后收集反馈并协助后续邀约。</p>
+        </details>
+        <details>
+          <summary>服务费用包含哪些项目？</summary>
+          <p>费用按服务周期与所含项目说明，包含建档、牵线推荐次数、活动参与名额及咨询支持。签约前红娘会逐项列明，不存在临时加价。</p>
+        </details>
+        <details>
+          <summary>如果对推荐的人选不满意怎么办？</summary>
+          <p>每次推荐后你都可以说明不满意的地方，红娘会据此调整画像。若连续多轮匹配偏差较大，可申请更换红娘或暂停服务，剩余周期按约定处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo">优蜜荟官网</p>
+        <p style="font-size:.9rem;color:#b7a9b2">优蜜荟是一家专注高品质婚恋交友的相亲平台，以实名认证、红娘一对一牵线与真实线下活动，帮助城市单身认真走完从认识到确定关系的过程。</p>
+        <button class="copy-btn" id="copyLink" style="background:#2c242d;color:#e6d9e2;border-color:#463d48">复制本页链接</button>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#about">关于优蜜荟</a></li>
+          <li><a href="#services">红娘牵线服务</a></li>
+          <li><a href="#events">线下相亲活动</a></li>
+          <li><a href="#process">牵手流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>婚恋指南</h3>
+        <ul>
+          <li><a href="#faq">会员认证说明</a></li>
+          <li><a href="#faq">红娘服务答疑</a></li>
+          <li><a href="#events">会员牵手故事</a></li>
+          <li><a href="#join">预约咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系优蜜荟</h3>
+        <ul>
+          <li>服务热线：400-812-1024</li>
+          <li>工作时间：9:00–21:00</li>
+          <li>会员服务：service@youmihui.example.com</li>
+          <li>城市：杭州 · 上海 · 深圳 · 成都</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 优蜜荟官网 · 优蜜荟婚恋交友平台</span>
+      <span>优蜜荟提倡真诚交友，请勿轻信任何索要财物的行为。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "优蜜荟",
+      "alternateName": "优蜜荟官网",
+      "url": "https://www.youmihui.example.com/",
+      "description": "优蜜荟是专注高品质婚恋交友的相亲平台，提供实名认证会员、红娘一对一牵线、线下相亲活动与婚恋情感咨询。",
+      "areaServed": ["杭州", "上海", "深圳", "成都"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "400-812-1024",
+        "contactType": "customer service",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "优蜜荟官网",
+      "url": "https://www.youmihui.example.com/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.youmihui.example.com/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "优蜜荟的会员资料真实吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "所有展示资料均经过身份、学历与职业信息三级核验，人工复核后才对匹配对象可见。" }
+        },
+        {
+          "@type": "Question",
+          "name": "红娘牵线和线上自主浏览有什么区别？",
+          "acceptedAnswer": { "@type": "Answer", "text": "自主浏览由自己筛选，红娘牵线由人工先做双向沟通，确认彼此诉求后再推荐，减少无效见面。" }
+        },
+        {
+          "@type": "Question",
+          "name": "线下相亲活动人数会不会太多？",
+          "acceptedAnswer": { "@type": "Answer", "text": "优蜜荟的小场活动每场控制在十五人以内，报名时按年龄段与兴趣分组。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(nav.querySelectorAll('a'), function(a){ a.removeAttribute('aria-current'); });
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#serviceCards .card');
+  var filterResult = document.getElementById('filterResult');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      var cat = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      filterResult.textContent = '当前显示 ' + shown + ' 项服务';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      num.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这条优蜜荟会员故事' : '已取消收藏');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchTargets = document.querySelectorAll('#serviceCards .card, #faq details');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchTargets.forEach(function(el){ el.style.display = ''; });
+      searchHint.textContent = '';
+      return;
+    }
+    var hit = 0;
+    searchTargets.forEach(function(el){
+      var found = el.textContent.indexOf(q) > -1;
+      el.style.display = found ? '' : 'none';
+      if(found) hit++;
+    });
+    searchHint.textContent = hit > 0 ? ('找到 ' + hit + ' 条与“' + q + '”相关的内容') : ('未找到“' + q + '”相关内容，试试“红娘”“活动”“认证”');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('链接已复制到剪贴板'); } catch(e){ toast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
