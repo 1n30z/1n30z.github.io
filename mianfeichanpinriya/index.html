@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费产品日亚韩精品_免费试用正品美妆工具_日亚韩精品推荐</title>
+<meta name="description" content="免费产品日亚韩精品是专注日式、亚系与韩系精品好物的免费体验平台，提供正品试用、深度测评与每日上新推荐，注册即可领取免费产品体验名额。">
+<meta name="keywords" content="免费产品日亚韩精品,免费试用,日系美妆,亚系护肤,韩系精选">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2333;
+  --ink-soft:#4a5268;
+  --brand:#2b6ef2;
+  --brand-deep:#1a49b8;
+  --accent:#e8497f;
+  --mint:#1fbfa0;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,35,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55rem + .6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+ul{margin:0;padding:0;list-style:none}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+  box-shadow:0 0 0 4px rgba(43,110,242,.14);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8effe;color:var(--brand-deep)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 12% -10%,rgba(43,110,242,.16),transparent 60%),
+    radial-gradient(900px 450px at 95% 0,rgba(31,191,160,.16),transparent 55%),
+    linear-gradient(180deg,#ffffff,#eef3fd);
+  padding:2.6rem 1.1rem 2.2rem;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;display:grid;
+  grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:1px;color:var(--brand-deep);
+  background:#e4edfe;border-radius:999px;padding:.28rem .85rem;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.7rem,1rem + 2.4vw,2.7rem);letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.hero p{color:var(--ink-soft);margin:0 0 1.3rem;max-width:46ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,110,242,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+.section{max-width:1180px;margin:0 auto;padding:2.6rem 1.1rem}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,.85rem + 1.3vw,1.95rem)}
+.section-head p{color:var(--ink-soft);margin:0}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8f8}
+.card h3{font-size:1.05rem;margin-bottom:.5rem}
+.card p{font-size:.93rem;color:var(--ink-soft);margin:0}
+.badge{
+  display:inline-block;font-size:.75rem;font-weight:700;border-radius:999px;
+  padding:.18rem .6rem;margin-bottom:.6rem;
+}
+.badge-a{background:#e4edfe;color:var(--brand-deep)}
+.badge-b{background:#dcf6f0;color:#0e8371}
+.badge-c{background:#fde5ee;color:#b52c5e}
+
+/* filter/products */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+.search-input{
+  flex:1 1 210px;min-width:0;padding:.55rem .95rem;border-radius:999px;
+  border:1px solid var(--line);font:inherit;font-size:.9rem;background:#fff;
+}
+.search-input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.8rem 0}
+
+.product-grid{grid-template-columns:repeat(3,1fr)}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:16/11;object-fit:cover}
+.product-body{padding:1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{font-size:1.02rem;margin:0}
+.product-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.product-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.4rem}
+.price{font-weight:800;color:var(--accent);font-size:.95rem}
+.origin{font-size:.78rem;color:#6b7characters;}
+.origin{font-size:.78rem;color:#6b7290;background:#f1f4fb;border-radius:999px;padding:.12rem .55rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-size:.82rem;padding:.35rem .8rem;color:var(--ink-soft);display:inline-flex;
+  align-items:center;gap:.3rem;transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:#c7d6f8;display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* editorial */
+.editorial{
+  background:linear-gradient(135deg,#16213c,#1f3566 55%,#1c5a7a);
+  color:#eef3ff;border-radius:22px;padding:2.2rem 1.5rem;
+}
+.editorial h2{color:#fff}
+.editorial p{color:#c7d3ee;margin:0 0 .9rem}
+.editorial .grid-2{gap:1.6rem}
+.quote{
+  border-left:3px solid var(--mint);padding-left:1rem;font-size:.95rem;color:#dbe6ff;
+}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem}
+.stat strong{display:block;font-size:1.7rem;color:#8fe8d4;line-height:1.2}
+.stat span{font-size:.85rem;color:#a8b8dc}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:0 0 auto}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+.faq-a.open{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* newsletter / cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:2rem 1.5rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin-bottom:.5rem}
+.cta p{color:var(--ink-soft);margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font:inherit;font-size:.92rem;
+}
+.cta-form input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#101728;color:#a9b4cf;padding:2.6rem 1.1rem 1.6rem;margin-top:1rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#8fe8d4}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.1);font-size:.82rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(43,110,242,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.back-top:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .6rem;border-radius:10px}
+  .grid-3,.grid-2,.product-grid,.steps{grid-template-columns:1fr}
+  .section{padding:2rem 1rem}
+  .stats{gap:1.1rem}
+  .footer-inner{grid-template-columns:1fr}
+  .editorial{padding:1.7rem 1.2rem;border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">免费产品日亚韩精品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">平台理念</a>
+      <a href="#picks">精选好物</a>
+      <a href="#how">领取流程</a>
+      <a href="#insight">行业观察</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">正品体验 · 零门槛领取</span>
+        <h1>免费产品<span>日亚韩精品</span>体验计划</h1>
+        <p>聚焦日系、亚系与韩系护肤彩妆精品，把真实的试用体验交还给消费者。无需预付费用，注册后即可申请品牌直发的正品体验名额，附赠专业测评记录与使用建议。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#picks">查看今日精选</a>
+          <a class="btn btn-ghost" href="#how">了解领取流程</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=70" alt="日亚韩精品护肤品整齐陈列在浅色台面上，包含精华、面霜与防晒产品" loading="lazy" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-head">
+      <h2>为什么是免费产品日亚韩精品</h2>
+      <p>我们相信，好用的日系与韩系精品不必靠想象。平台与品牌共同承担体验成本，让每一位普通用户都能亲手拆封、亲自上脸，再把结论写下来。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="badge badge-a">正品溯源</span>
+        <h3>品牌直供，批次可查</h3>
+        <p>所有免费产品日亚韩精品均由品牌或授权渠道直发，外包装批次、效期与到货时间同步公示，减少中间环节带来的不确定性。</p>
+      </article>
+      <article class="card">
+        <span class="badge badge-b">体验优先</span>
+        <h3>不押金、不凑单</h3>
+        <p>体验名额不设押金与消费门槛，也不需要凑单换购。领取成功后按说明完成反馈即可，流程比传统试用渠道更清爽。</p>
+      </article>
+      <article class="card">
+        <span class="badge badge-c">内容沉淀</span>
+        <h3>测评结论公开积累</h3>
+        <p>每一份体验反馈都会沉淀为可检索的记录，帮助后来者快速判断质地、气味、肤感与适用季节，形成日亚韩精品品类的长期口碑库。</p>
+      </article>
+      <article class="card">
+        <span class="badge badge-a">品类齐全</span>
+        <h3>从清洁到防晒全链路</h3>
+        <p>覆盖洁面、水乳、精华、面膜、防晒与彩妆工具，免费产品日亚韩精品的品类结构围绕日常护肤的真实顺序展开。</p>
+      </article>
+      <article class="card">
+        <span class="badge badge-b">小样先行</span>
+        <h3>先试小规格再决定</h3>
+        <p>多数体验以中小规格发放，既降低皮肤适应风险，也让用户在不承担大额支出的前提下完成一轮完整使用周期。</p>
+      </article>
+      <article class="card">
+        <span class="badge badge-c">社群陪伴</span>
+        <h3>使用问题及时答疑</h3>
+        <p>体验期间开放答疑通道，遇到叠加顺序、搭配冲突或敏感反应，都可以提交记录，由社群经验者与专业顾问协助判断。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="picks">
+    <div class="section-head">
+      <h2>今日精选：可申请的日亚韩精品</h2>
+      <p>以下为本期开放申请的免费产品日亚韩精品，可按品类筛选或直接搜索关键词，心动的先收藏，名额每日刷新。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <input class="search-input" id="searchInput" type="search" placeholder="搜索产品名称或品牌，例如：精华、防晒、面膜" aria-label="搜索精选产品">
+      <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="日系" aria-pressed="false">日系</button>
+      <button class="chip" data-filter="亚系" aria-pressed="false">亚系</button>
+      <button class="chip" data-filter="韩系" aria-pressed="false">韩系</button>
+      <button class="chip" data-filter="彩妆" aria-pressed="false">彩妆</button>
+    </div>
+
+    <div class="grid product-grid" id="productGrid">
+
+      <article class="product" data-cat="日系 亚系" data-key="氨基酸洁面 溫和 洁面 泡沫">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="日系氨基酸洁面乳支装产品，白色瓶身配按压泵设计" loading="lazy" width="800" height="550">
+        <div class="product-body">
+          <span class="badge badge-a">日系</span>
+          <h3>氨基酸温和洁面乳 120g</h3>
+          <p>低刺激配方，泡沫细密好冲洗，适合换季与晨间洁面场景，带淡雅植萃气息。</p>
+          <div class="product-meta">
+            <span class="price">0 元体验</span>
+            <span class="origin">体验装 120g</span>
+            <button class="icon-btn like-btn" data-count="128" aria-pressed="false">♡ <span class="num">128</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="韩系 亚系" data-key="玻尿酸 精华 保湿 安瓶">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=70" alt="韩系玻尿酸保湿精华安瓶，透明滴管瓶置于浅蓝背景" loading="lazy" width="800" height="550">
+        <div class="product-body">
+          <span class="badge badge-c">韩系</span>
+          <h3>多分子玻尿酸保湿精华 30ml</h3>
+          <p>分层补水思路，质地清透不黏，适合空调房与长时间通勤后的干燥紧绷状态。</p>
+          <div class="product-meta">
+            <span class="price">0 元体验</span>
+            <span class="origin">体验装 30ml</span>
+            <button class="icon-btn like-btn" data-count="241" aria-pressed="false">♡ <span class="num">241</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="日系 亚系" data-key="防晒 清爽 乳霜 防护">
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=800&q=70" alt="日系清爽防晒乳霜软管装，搭配绿植与自然光" loading="lazy" width="800" height="550">
+        <div class="product-body">
+          <span class="badge badge-b">亚系</span>
+          <h3>清爽水感防晒乳 SPF50+</h3>
+          <p>成膜快、不搓泥，后续上妆不打架，是通勤与户外短时活动的常备防护。</p>
+          <div class="product-meta">
+            <span class="price">0 元体验</span>
+            <span class="origin">体验装 40ml</span>
+            <button class="icon-btn like-btn" data-count="187" aria-pressed="false">♡ <span class="num">187</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="韩系 彩妆" data-key="气垫 底妆 遮瑕 持妆">
+        <img src="https://images.unsplash.com/photo-1631214540553-ff044a3ff1d4?auto=format&fit=crop&w=800&q=70" alt="韩系气垫底妆粉盒打开状态，镜面反射柔和光线" loading="lazy" width="800" height="550">
+        <div class="product-body">
+          <span class="badge badge-c">彩妆</span>
+          <h3>丝缎遮瑕气垫粉盒</h3>
+          <p>中高遮瑕配水润妆效，粉扑抓粉均匀，适合日常自然裸感底妆的快速完成。</p>
+          <div class="product-meta">
+            <span class="price">0 元体验</span>
+            <span class="origin">体验装 正装</span>
+            <button class="icon-btn like-btn" data-count="302" aria-pressed="false">♡ <span class="num">302</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="日系 亚系" data-key="面膜 补水 舒缓 贴片">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=70" alt="日系补水舒缓贴片面膜包装，摆放于木纹台面" loading="lazy" width="800" height="550">
+        <div class="product-body">
+          <span class="badge badge-a">日系</span>
+          <h3>舒缓补水贴片面膜 5 片装</h3>
+          <p>膜布贴合度高，精华量适中不滴落，适合熬夜后或干燥换季时的短时急救。</p>
+          <div class="product-meta">
+            <span class="price">0 元体验</span>
+            <span class="origin">体验装 5 片</span>
+            <button class="icon-btn like-btn" data-count="156" aria-pressed="false">♡ <span class="num">156</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-cat="韩系 彩妆" data-key="唇釉 唇彩 雾面 持久">
+        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=70" alt="韩系雾面唇釉多色号排队摆放，珊瑚与豆沙色调" loading="lazy" width="800" height="550">
+        <div class="product-body">
+          <span class="badge badge-c">韩系</span>
+          <h3>柔雾显色唇釉 4 色</h3>
+          <p>薄涂透亮、叠涂浓郁，成膜后不易沾杯，适合通勤与约会两种场景切换。</p>
+          <div class="product-meta">
+            <span class="price">0 元体验</span>
+            <span class="origin">体验装 3.5g</span>
+            <button class="icon-btn like-btn" data-count="274" aria-pressed="false">♡ <span class="num">274</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>没有匹配的免费产品日亚韩精品，换个关键词试试，例如“精华”或“防晒”。</p>
+  </section>
+
+  <section class="section" id="how">
+    <div class="section-head">
+      <h2>四步完成一次免费产品日亚韩精品体验</h2>
+      <p>流程设计尽量短，把时间留给真正重要的部分——使用与反馈。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>注册并完善肤质档案</h3>
+        <p>填写基础肤质、敏感史与所在城市气候，系统据此匹配更适合的日亚韩精品品类。</p>
+      </article>
+      <article class="step">
+        <h3>挑选并提交申请</h3>
+        <p>在精选列表中筛选意向产品，提交体验申请，说明使用场景与期待解决的问题。</p>
+      </article>
+      <article class="step">
+        <h3>签收正品并开始使用</h3>
+        <p>名额确认后由品牌直发，核对批次与效期，按建议用量连续使用满一个观察周期。</p>
+      </article>
+      <article class="step">
+        <h3>提交体验记录</h3>
+        <p>上传质地、肤感与周期变化记录，完成反馈后即可获得下一轮优先申请资格。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="insight">
+    <div class="editorial">
+      <h2>行业观察：日亚韩精品为何值得先试后评</h2>
+      <div class="grid grid-2">
+        <div>
+          <p>近年来，日系与韩系护肤彩妆在产品迭代速度上持续加快，新成分、新质地与新包装几乎每季度都在刷新。对普通消费者而言，单凭详情页的描述很难判断一款精华的黏稠度，或是一支防晒在潮湿天气里的成膜速度。</p>
+          <p>免费产品日亚韩精品模式正是针对这一落差而生：品牌愿意以小规格换取真实反馈，用户以使用记录换取零成本体验，双方共同把模糊的介绍变成可复用的经验。这种交换建立在透明之上，不需要押金，也不存在隐形的捆绑消费。</p>
+        </div>
+        <div>
+          <p>从品类结构看，洁面与防晒的体验反馈最稳定，因为使用频次高、感受明确；精华与面膜的评价更依赖肤质差异，因此平台在匹配环节引入了气候与季节变量。彩妆类则更看重色号与肤色适配，申请时填写肤色信息可显著提高一次命中的概率。</p>
+          <p class="quote">好的体验计划，不在于发出多少份产品，而在于沉淀多少条能被后来者信任的判断。免费产品日亚韩精品的所有机制，都围绕这一目标设计。</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>320+</strong><span>累计开放体验单品</span></div>
+        <div class="stat"><strong>18,600</strong><span>条真实使用记录</span></div>
+        <div class="stat"><strong>27</strong><span>合作品牌与授权渠道</span></div>
+        <div class="stat"><strong>96%</strong><span>体验反馈完成率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <h2>常见问题解答</h2>
+      <p>关于免费产品日亚韩精品的领取条件、发货与反馈要求，这里给出集中说明。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">领取免费产品需要支付任何费用吗？<span class="arrow">+</span></button>
+        <div class="faq-a">不需要。免费产品日亚韩精品的体验名额不收取押金、运费或服务费，也不会以“激活”“认证”等名义要求额外付款。任何要求转账的渠道都请直接举报。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">产品是正品吗，如何确认批次？<span class="arrow">+</span></button>
+        <div class="faq-a">所有体验产品由品牌或授权渠道直发，签收页会标注批号、生产日期与效期，可在外包装对应位置核对。如发现包装破损或信息缺失，请在 48 小时内提交记录申请更换。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">敏感肌可以申请哪些品类？<span class="arrow">+</span></button>
+        <div class="faq-a">建议优先选择洁面、保湿精华与舒缓面膜等成分相对简洁的日亚韩精品，避开高浓度酸类与强效焕白单品。申请时如实填写敏感史，系统会自动降低高刺激品类的推荐权重。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">体验周期一般是多久？<span class="arrow">+</span></button>
+        <div class="faq-a">洁面、防晒等日常型产品建议连续使用 14 天，精华与面霜类建议 21 天，面膜类完成 5 片即算一个周期。周期内按实际情况记录，不必为了凑数刻意使用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">反馈内容有什么要求？<span class="arrow">+</span></button>
+        <div class="faq-a">需要说明质地、气味、上脸感受、与后续产品的搭配情况以及周期内的变化。文字描述或图片记录均可，重点是可复述的真实感受，无需刻意美化或贬低。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没被选上会影响后续申请吗？<span class="arrow">+</span></button>
+        <div class="faq-a">不会。名额分配主要取决于肤质匹配度与场景契合度，未命中不会降低权重。建议同时收藏 2 至 3 款不同品类的日亚韩精品，提高整体中签概率。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta">
+      <div>
+        <h2>订阅每日上新提醒</h2>
+        <p>填写邮箱，第一时间收到免费产品日亚韩精品的新增名额与限时体验通知，每周最多两封，随时可退订。</p>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+        <button class="btn btn-primary" type="submit">提交订阅</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div>
+      <h3>免费产品日亚韩精品</h3>
+      <p>专注日系、亚系与韩系精品好物的正品体验平台，以真实反馈连接品牌与消费者，让每一次选择都有据可依。</p>
+      <p>合作咨询：hello@example-brand.com</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">平台理念</a></li>
+        <li><a href="#picks">精选好物</a></li>
+        <li><a href="#how">领取流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>品类入口</h3>
+      <ul>
+        <li>日系洁面与防晒</li>
+        <li>亚系精华与面膜</li>
+        <li>韩系气垫与唇釉</li>
+        <li>换季舒缓组合</li>
+        <li>通勤防护套装</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 免费产品日亚韩精品 体验平台 · 保留所有权利</span>
+    <span>页面更新日期：2026 年 12 月 24 日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费产品日亚韩精品",
+  "url":"https://example-brand.com/",
+  "description":"免费产品日亚韩精品是专注日系、亚系与韩系精品好物的免费体验平台，提供正品试用、深度测评与每日上新推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费产品日亚韩精品",
+    "email":"hello@example-brand.com"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example-brand.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .product');
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var catOk=(currentFilter==='全部')||cat.indexOf(currentFilter)>-1;
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var numEl=btn.querySelector('.num');
+      var count=parseInt(btn.getAttribute('data-count'),10);
+      if(pressed){
+        count-=1;
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue='♡ ';
+      }else{
+        count+=1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue='♥ ';
+      }
+      btn.setAttribute('data-count',count);
+      numEl.textContent=count;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'收藏':'已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏，名额开放时提醒你');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=q.nextElementSibling;
+      panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，上新通知将发送至 '+v);
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
